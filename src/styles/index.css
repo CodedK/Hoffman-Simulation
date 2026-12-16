@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "uplot/dist/uPlot.min.css";
+
+@theme {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, monospace;
+
+  --color-bench-950: #09090b;
+  --color-bench-900: #111114;
+  --color-bench-850: #16161b;
+  --color-bench-800: #1c1c22;
+  --color-accent: #2dd4bf;
+  --color-accent-ink: #042f2e;
+
+  --color-strat-truth: #56b4e9;
+  --color-strat-ui: #e69f00;
+  --color-strat-evo: #009e73;
+}
+
+:root {
+  color-scheme: dark;
+  --surface-canvas: #09090b;
+  --surface-panel: #111114;
+  --surface-elevated: #18181d;
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --specular-top: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+html,
+body,
+#root {
+  min-height: 100dvh;
+  background-color: var(--surface-canvas);
+  color: #f4f4f5;
+  font-family: var(--font-sans);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Machined Double-Bezel container for primary optical viewport and transport dock */
+.bezel-outer {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--specular-top), 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+.bezel-inner {
+  background: var(--surface-panel);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: var(--specular-top);
+}
+
+.hairline-panel {
+  background: var(--surface-panel);
+  border: 1px solid var(--border-hairline);
+}
+
+/* Crisp dark styling for uPlot charts */
+.uplot {
+  font-family: var(--font-mono) !important;
+  color: #a1a1aa;
+}
+
+.uplot .u-legend {
+  display: none;
+}
+
+.uplot .u-axis {
+  color: #71717a;
+}
+
+/* Subtle custom scrollbars for telemetry rail */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

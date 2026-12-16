@@ -1,0 +1,36 @@
+{
+  "grid_size": 20,
+  "num_agents": 60,
+  "num_steps": 20000,
+  "max_agents": 120,
+  "seed": null,
+  "energy_loss_move": 1,
+  "reproduction_energy_threshold": 150,
+  "reproduction_energy_cost": 50,
+  "mutation_rate": 0.05,
+  "exploration_rate": 0.1,
+  "decision_epsilon": 0.5,
+  "initial_agent_types": ["truth", "ui", "evolving_ui"],
+  "payoff": {
+    "good_bands": [[48, 80], [176, 208]],
+    "energy_gain_food": 10,
+    "energy_loss_danger": 8,
+    "noise": 0.5
+  },
+  "perception": {
+    "truth_bins": 8,
+    "truth_cost": 0.5,
+    "ui_cost": 0.0
+  },
+  "environment_update_frequency": 500,
+  "environment_volatility": 0.5,
+  "catastrophe_frequency": 0.2,
+  "logging": {
+    "enabled": true,
+    "log_frequency": 500,
+    "save_to_file": true
+  },
+  "visualization": {
+    "save_plots": true
+  }
+}

@@ -1,0 +1,818 @@
+{
+  "source_commit": "bda4544",
+  "source_version": "1.2.0",
+  "stats_oracle": {
+    "t_cdf_cases": [
+      {
+        "t": 0.0,
+        "df": 5,
+        "cdf": 0.5,
+        "two_sided_p": 1.0
+      },
+      {
+        "t": 1.5,
+        "df": 10,
+        "cdf": 0.9177463367772799,
+        "two_sided_p": 0.16450732644544017
+      },
+      {
+        "t": -2.3,
+        "df": 14,
+        "cdf": 0.018675137248756402,
+        "two_sided_p": 0.037350274497512805
+      },
+      {
+        "t": 2.045,
+        "df": 29,
+        "cdf": 0.9749879620387941,
+        "two_sided_p": 0.050024075922411704
+      },
+      {
+        "t": 4.5,
+        "df": 4,
+        "cdf": 0.9945887247686959,
+        "two_sided_p": 0.010822550462608247
+      },
+      {
+        "t": 10.0,
+        "df": 100,
+        "cdf": 0.9999999999999999,
+        "two_sided_p": 9.901688984594094e-17
+      },
+      {
+        "t": 0.25,
+        "df": 1,
+        "cdf": 0.5779791303773694,
+        "two_sided_p": 0.8440417392452614
+      },
+      {
+        "t": 3.182,
+        "df": 3,
+        "cdf": 0.9749914317283431,
+        "two_sided_p": 0.05001713654331375
+      }
+    ],
+    "t_ppf_cases": [
+      {
+        "p": 0.975,
+        "df": 1,
+        "ppf": 12.706204736432095
+      },
+      {
+        "p": 0.975,
+        "df": 4,
+        "ppf": 2.7764451051977987
+      },
+      {
+        "p": 0.975,
+        "df": 9,
+        "ppf": 2.2621571628540993
+      },
+      {
+        "p": 0.975,
+        "df": 29,
+        "ppf": 2.045229642132703
+      },
+      {
+        "p": 0.975,
+        "df": 99,
+        "ppf": 1.9842169515086827
+      },
+      {
+        "p": 0.995,
+        "df": 14,
+        "ppf": 2.976842734370834
+      },
+      {
+        "p": 0.95,
+        "df": 19,
+        "ppf": 1.729132811521367
+      }
+    ],
+    "power_cases": [
+      {
+        "n": 5,
+        "dz": 0.0,
+        "alpha": 0.05,
+        "power": 0.04999999999999977
+      },
+      {
+        "n": 10,
+        "dz": 0.5,
+        "alpha": 0.05,
+        "power": 0.2931756064984804
+      },
+      {
+        "n": 20,
+        "dz": 0.8,
+        "alpha": 0.05,
+        "power": 0.923898755388585
+      },
+      {
+        "n": 30,
+        "dz": -1.2,
+        "alpha": 0.05,
+        "power": 0.9999941677819171
+      },
+      {
+        "n": 30,
+        "dz": 0.3,
+        "alpha": 0.01,
+        "power": 0.15267885957960747
+      },
+      {
+        "n": 15,
+        "dz": 2.5,
+        "alpha": 0.05,
+        "power": 0.9999999999982068
+      },
+      {
+        "n": 4,
+        "dz": 1.0,
+        "alpha": 0.05,
+        "power": 0.2887524164016244
+      },
+      {
+        "n": 50,
+        "dz": 0.4,
+        "alpha": 0.05,
+        "power": 0.7917871892678123
+      }
+    ],
+    "mpr_cases": [
+      {
+        "p": 0.0,
+        "mpr": 1e+300
+      },
+      {
+        "p": 1e-12,
+        "mpr": 13314000942.20078
+      },
+      {
+        "p": 1e-06,
+        "mpr": 26628.00188440156
+      },
+      {
+        "p": 0.001,
+        "mpr": 53.25600376880312
+      },
+      {
+        "p": 0.01,
+        "mpr": 7.988400565320467
+      },
+      {
+        "p": 0.05,
+        "mpr": 2.456023486604883
+      },
+      {
+        "p": 0.1,
+        "mpr": 1.5976801130640934
+      },
+      {
+        "p": 0.3678,
+        "mpr": 1.000000023317475
+      },
+      {
+        "p": 0.37,
+        "mpr": 1.0
+      },
+      {
+        "p": 0.5,
+        "mpr": 1.0
+      },
+      {
+        "p": 1.0,
+        "mpr": 1.0
+      }
+    ],
+    "dominance_cases": [
+      {
+        "name": "strong_fbt",
+        "truth": [
+          0,
+          2,
+          1,
+          0,
+          3,
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        "ui": [
+          120,
+          118,
+          119,
+          120,
+          117,
+          120,
+          119,
+          118,
+          120,
+          119
+        ],
+        "expected": {
+          "p_value": 2.982641928883901e-17,
+          "effect_size": -111.94462916996062,
+          "confidence_interval": [
+            -119.50810477523606,
+            -116.49189522476394
+          ],
+          "power": 1.0,
+          "interpretation": "Interface agents significantly outperformed truth agents (paired test, p = 2.98e-17). Effect size is large (d = -111.945). This is consistent with Hoffman's fitness-beats-truth theorem.",
+          "significant": true,
+          "bayes_factor_bound": 324143083855960.0
+        }
+      },
+      {
+        "name": "perfect_separation",
+        "truth": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ui": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "expected": {
+          "p_value": 0.0,
+          "effect_size": -1000.0,
+          "confidence_interval": [
+            -120.0,
+            -120.0
+          ],
+          "power": 1.0,
+          "interpretation": "Interface agents significantly outperformed truth agents (paired test, p = 0). Effect size is large (d = -1000.000). This is consistent with Hoffman's fitness-beats-truth theorem.",
+          "significant": true,
+          "bayes_factor_bound": 1e+300
+        }
+      },
+      {
+        "name": "identical_zero_diff",
+        "truth": [
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "ui": [
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "expected": {
+          "p_value": 1.0,
+          "effect_size": 0.0,
+          "confidence_interval": [
+            0.0,
+            0.0
+          ],
+          "power": 0.04999999999999977,
+          "interpretation": "No significant difference between strategies (paired test, p = 1). Effect size is negligible (d = 0.000). Both strategies appear equally viable.",
+          "significant": false,
+          "bayes_factor_bound": 1.0
+        }
+      },
+      {
+        "name": "truth_wins",
+        "truth": [
+          90,
+          95,
+          88,
+          92,
+          96,
+          91,
+          93,
+          89
+        ],
+        "ui": [
+          30,
+          25,
+          32,
+          28,
+          24,
+          29,
+          27,
+          31
+        ],
+        "expected": {
+          "p_value": 7.703163134655088e-09,
+          "effect_size": 22.55154256524533,
+          "confidence_interval": [
+            58.791911551513934,
+            68.20808844848607
+          ],
+          "power": 1.0,
+          "interpretation": "Truth agents significantly outperformed interface agents (paired test, p = 7.7e-09). Effect size is large (d = 22.552). This suggests truthful perception provided a fitness advantage.",
+          "significant": true,
+          "bayes_factor_bound": 2556357.2424483905
+        }
+      },
+      {
+        "name": "noisy_null",
+        "truth": [
+          42,
+          38,
+          45,
+          39,
+          41,
+          44,
+          37,
+          43
+        ],
+        "ui": [
+          40,
+          41,
+          42,
+          41,
+          40,
+          42,
+          40,
+          41
+        ],
+        "expected": {
+          "p_value": 0.7848815134082947,
+          "effect_size": 0.11715583722580122,
+          "confidence_interval": [
+            -1.8340721707757197,
+            2.3340721707757197
+          ],
+          "power": 0.057021836933928274,
+          "interpretation": "No significant difference between strategies (paired test, p = 0.785). Effect size is negligible (d = 0.117). Both strategies appear equally viable.",
+          "significant": false,
+          "bayes_factor_bound": 1.0
+        }
+      }
+    ],
+    "share_cases": [
+      {
+        "name": "ieee754_constant_third",
+        "shares": [
+          33.333333333333336,
+          33.333333333333336,
+          33.333333333333336,
+          33.333333333333336,
+          33.333333333333336,
+          33.333333333333336,
+          33.333333333333336,
+          33.333333333333336,
+          33.333333333333336,
+          33.333333333333336
+        ],
+        "baseline": 33.333333333333336,
+        "expected": {
+          "mean_share_pct": 33.33333333333333,
+          "baseline_share_pct": 33.333333333333336,
+          "p_below_baseline": 1.0,
+          "significantly_below": false,
+          "p_above_baseline": 1.0,
+          "significantly_above": false
+        }
+      },
+      {
+        "name": "below_baseline",
+        "shares": [
+          2.0,
+          5.0,
+          1.0,
+          0.0,
+          4.0,
+          3.0
+        ],
+        "baseline": 33.333333333333336,
+        "expected": {
+          "mean_share_pct": 2.5,
+          "baseline_share_pct": 33.333333333333336,
+          "p_below_baseline": 8.792504100069517e-08,
+          "significantly_below": true,
+          "p_above_baseline": 0.999999912074959,
+          "significantly_above": false
+        }
+      },
+      {
+        "name": "above_baseline",
+        "shares": [
+          55.0,
+          62.0,
+          58.0,
+          60.0,
+          57.0,
+          61.0
+        ],
+        "baseline": 33.333333333333336,
+        "expected": {
+          "mean_share_pct": 58.833333333333336,
+          "baseline_share_pct": 33.333333333333336,
+          "p_below_baseline": 0.9999987454607014,
+          "significantly_below": false,
+          "p_above_baseline": 1.254539298568558e-06,
+          "significantly_above": true
+        }
+      },
+      {
+        "name": "constant_zero_below",
+        "shares": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "baseline": 33.333333333333336,
+        "expected": {
+          "mean_share_pct": 0.0,
+          "baseline_share_pct": 33.333333333333336,
+          "p_below_baseline": 0.0,
+          "significantly_below": true,
+          "p_above_baseline": 1.0,
+          "significantly_above": false
+        }
+      }
+    ]
+  },
+  "explanation_oracle": {
+    "purity_default": [
+      {
+        "label": "t0",
+        "lo": 0,
+        "hi": 31,
+        "good": 0,
+        "size": 32,
+        "good_frac": 0.0,
+        "is_pure": true
+      },
+      {
+        "label": "t1",
+        "lo": 32,
+        "hi": 63,
+        "good": 16,
+        "size": 32,
+        "good_frac": 0.5,
+        "is_pure": false
+      },
+      {
+        "label": "t2",
+        "lo": 64,
+        "hi": 95,
+        "good": 17,
+        "size": 32,
+        "good_frac": 0.53125,
+        "is_pure": false
+      },
+      {
+        "label": "t3",
+        "lo": 96,
+        "hi": 127,
+        "good": 0,
+        "size": 32,
+        "good_frac": 0.0,
+        "is_pure": true
+      },
+      {
+        "label": "t4",
+        "lo": 128,
+        "hi": 159,
+        "good": 0,
+        "size": 32,
+        "good_frac": 0.0,
+        "is_pure": true
+      },
+      {
+        "label": "t5",
+        "lo": 160,
+        "hi": 191,
+        "good": 16,
+        "size": 32,
+        "good_frac": 0.5,
+        "is_pure": false
+      },
+      {
+        "label": "t6",
+        "lo": 192,
+        "hi": 223,
+        "good": 17,
+        "size": 32,
+        "good_frac": 0.53125,
+        "is_pure": false
+      },
+      {
+        "label": "t7",
+        "lo": 224,
+        "hi": 255,
+        "good": 0,
+        "size": 32,
+        "good_frac": 0.0,
+        "is_pure": true
+      }
+    ],
+    "precond_default": true,
+    "purity_mono": [
+      {
+        "label": "t0",
+        "lo": 0,
+        "hi": 31,
+        "good": 0,
+        "size": 32,
+        "good_frac": 0.0,
+        "is_pure": true
+      },
+      {
+        "label": "t1",
+        "lo": 32,
+        "hi": 63,
+        "good": 0,
+        "size": 32,
+        "good_frac": 0.0,
+        "is_pure": true
+      },
+      {
+        "label": "t2",
+        "lo": 64,
+        "hi": 95,
+        "good": 0,
+        "size": 32,
+        "good_frac": 0.0,
+        "is_pure": true
+      },
+      {
+        "label": "t3",
+        "lo": 96,
+        "hi": 127,
+        "good": 0,
+        "size": 32,
+        "good_frac": 0.0,
+        "is_pure": true
+      },
+      {
+        "label": "t4",
+        "lo": 128,
+        "hi": 159,
+        "good": 32,
+        "size": 32,
+        "good_frac": 1.0,
+        "is_pure": true
+      },
+      {
+        "label": "t5",
+        "lo": 160,
+        "hi": 191,
+        "good": 32,
+        "size": 32,
+        "good_frac": 1.0,
+        "is_pure": true
+      },
+      {
+        "label": "t6",
+        "lo": 192,
+        "hi": 223,
+        "good": 32,
+        "size": 32,
+        "good_frac": 1.0,
+        "is_pure": true
+      },
+      {
+        "label": "t7",
+        "lo": 224,
+        "hi": 255,
+        "good": 32,
+        "size": 32,
+        "good_frac": 1.0,
+        "is_pure": true
+      }
+    ],
+    "precond_mono": false,
+    "overlap_cases": [
+      {
+        "pred": [
+          [
+            48,
+            80
+          ],
+          [
+            176,
+            208
+          ]
+        ],
+        "good": [
+          [
+            48,
+            80
+          ],
+          [
+            176,
+            208
+          ]
+        ],
+        "expected": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "jaccard": 1.0
+        }
+      },
+      {
+        "pred": [
+          [
+            48,
+            80
+          ],
+          [
+            50,
+            75
+          ]
+        ],
+        "good": [
+          [
+            48,
+            80
+          ],
+          [
+            176,
+            208
+          ]
+        ],
+        "expected": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "jaccard": 0.5
+        }
+      },
+      {
+        "pred": [
+          [
+            0,
+            47
+          ]
+        ],
+        "good": [
+          [
+            48,
+            80
+          ],
+          [
+            176,
+            208
+          ]
+        ],
+        "expected": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "jaccard": 0.0
+        }
+      },
+      {
+        "pred": [
+          [
+            40,
+            90
+          ],
+          [
+            60,
+            100
+          ]
+        ],
+        "good": [
+          [
+            48,
+            80
+          ],
+          [
+            176,
+            208
+          ]
+        ],
+        "expected": {
+          "precision": 0.5409836065573771,
+          "recall": 0.5,
+          "jaccard": 0.35106382978723405
+        }
+      },
+      {
+        "pred": [],
+        "good": [
+          [
+            48,
+            80
+          ]
+        ],
+        "expected": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "jaccard": 0.0
+        }
+      }
+    ],
+    "snapshot_step60": {
+      "step": 60,
+      "fingerprint": "125e0cbd09e090c12d8a375da3691dd348c6ab7783994aeb5d41142b27716c9c",
+      "verdict": {
+        "status": "supports_fbt",
+        "headline": "Consistent with fitness-beats-truth (this run).",
+        "detail": "Truth has fallen to 16% from a 33% start while its bins straddle payoff boundaries (it cannot resolve food from danger). Consistent with the configured non-monotone scenario. Single seed, one run \u2014 use --statistical for a real verdict."
+      },
+      "evolving_alignment": {
+        "precision": 0.18337967940188107,
+        "recall": 0.17474747474747473,
+        "jaccard": 0.10227678487808224
+      },
+      "per_kind_counts": {
+        "truth": 19,
+        "ui": 86,
+        "evolving_ui": 15
+      },
+      "rolling_births_deaths": {
+        "truth": [
+          118,
+          119
+        ],
+        "ui": [
+          324,
+          258
+        ],
+        "evolving_ui": [
+          109,
+          114
+        ]
+      },
+      "trends": {
+        "truth": {
+          "count": 19,
+          "share": 0.15833333333333333,
+          "slope": -0.05118088357877188,
+          "direction": "declining",
+          "qualifier": "noisy"
+        },
+        "ui": {
+          "count": 86,
+          "share": 0.7166666666666667,
+          "slope": 1.0799388719088636,
+          "direction": "growing",
+          "qualifier": "clear"
+        },
+        "evolving_ui": {
+          "count": 15,
+          "share": 0.125,
+          "slope": -0.22689636010002776,
+          "direction": "declining",
+          "qualifier": "clear"
+        }
+      }
+    }
+  },
+  "regime_baselines": [
+    {
+      "name": "A_non_monotone_default",
+      "n_runs": 12,
+      "steps": 1000,
+      "truth_share_mean_pct": 0.34722222222222227,
+      "baseline_share_pct": 33.33333333333333,
+      "supports_hoffman": true,
+      "support_level": "STRONG",
+      "effect_size": -231.42364780182848,
+      "p_value": 2.9257936311727217e-24
+    },
+    {
+      "name": "B_zero_cost_aliasing",
+      "n_runs": 12,
+      "steps": 1000,
+      "truth_share_mean_pct": 0.5555555555555556,
+      "baseline_share_pct": 33.33333333333333,
+      "supports_hoffman": true,
+      "support_level": "STRONG",
+      "effect_size": -152.43009326682616,
+      "p_value": 2.8890425010538596e-22
+    },
+    {
+      "name": "C_monotone_control",
+      "n_runs": 12,
+      "steps": 1000,
+      "truth_share_mean_pct": 47.56944444444445,
+      "baseline_share_pct": 33.33333333333333,
+      "supports_hoffman": null,
+      "support_level": "INCONCLUSIVE",
+      "effect_size": -0.9475202670863606,
+      "p_value": 0.1290192106143498
+    },
+    {
+      "name": "D_two_species_evolution",
+      "n_runs": 8,
+      "steps": 2000,
+      "truth_share_mean_pct": 39.479166666666664,
+      "baseline_share_pct": 50.0,
+      "supports_hoffman": null,
+      "support_level": "INCONCLUSIVE",
+      "effect_size": -0.43588311873681196,
+      "p_value": 0.5571166661701359
+    }
+  ]
+}
